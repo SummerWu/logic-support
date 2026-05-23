@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小草莓逻辑冒险</title>
+  <style>
+    :root {
+      --berry: #e94a6a;
+      --berry-dark: #bf2f50;
+      --cream: #fff8f2;
+      --mist: #f7fbff;
+      --text: #2d2430;
+      --soft: #706575;
+      --line: #f2c8d4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #ffe1ea 0, transparent 34%),
+        radial-gradient(circle at top right, #dff4ff 0, transparent 30%),
+        linear-gradient(180deg, var(--mist), var(--cream));
+    }
+
+    .wrap {
+      width: min(860px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+
+    .hero,
+    .card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: 0 18px 48px rgba(191, 47, 80, 0.08);
+    }
+
+    .hero {
+      padding: 32px;
+      margin-bottom: 18px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #ffe3eb;
+      color: var(--berry);
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 36px;
+      line-height: 1.15;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--soft);
+      font-size: 17px;
+      line-height: 1.75;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      padding: 24px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    p {
+      margin: 0;
+      color: var(--soft);
+      line-height: 1.7;
+    }
+
+    .link {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--berry), var(--berry-dark));
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 24px 0 40px;
+      }
+
+      .hero,
+      .card {
+        border-radius: 22px;
+      }
+
+      .hero,
+      .card {
+        padding: 22px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="tag">小草莓逻辑冒险</div>
+      <h1>应用支持与隐私说明</h1>
+      <p class="sub">这里提供这款应用的技术支持信息和隐私政策页面，可用于 App Store Connect 的 Support URL 和 Privacy Policy URL。</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>技术支持</h2>
+        <p>如果你在使用过程中遇到问题，或需要联系开发者，可以查看技术支持页面。</p>
+        <a class="link" href="./support.html">打开技术支持页</a>
+      </article>
+
+      <article class="card">
+        <h2>隐私政策</h2>
+        <p>如果你需要在上架时填写隐私政策链接，可以直接使用隐私政策页面。</p>
+        <a class="link" href="./privacy-policy.html">打开隐私政策页</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

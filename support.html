@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小草莓逻辑冒险 - 技术支持</title>
+  <style>
+    :root {
+      --berry: #e94a6a;
+      --berry-dark: #bf2f50;
+      --cream: #fff8f2;
+      --mist: #f7fbff;
+      --text: #2d2430;
+      --soft: #706575;
+      --line: #f2c8d4;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #ffe1ea 0, transparent 36%),
+        radial-gradient(circle at bottom right, #dff4ff 0, transparent 30%),
+        linear-gradient(180deg, var(--mist), var(--cream));
+      min-height: 100vh;
+    }
+
+    .wrap {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: 0 18px 48px rgba(191, 47, 80, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.15;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--soft);
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid #f3e4ea;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+
+    p, li {
+      font-size: 16px;
+      line-height: 1.75;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    .contact {
+      display: inline-block;
+      margin-top: 8px;
+      color: white;
+      background: linear-gradient(135deg, var(--berry), var(--berry-dark));
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .foot {
+      margin-top: 16px;
+      color: var(--soft);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>小草莓逻辑冒险</h1>
+      <p class="sub">感谢使用这款数学逻辑闯关游戏。如果你在使用过程中遇到问题，或想反馈建议，可以通过下面的方式联系我们。</p>
+
+      <div class="section">
+        <h2>支持内容</h2>
+        <ul>
+          <li>应用安装与启动问题</li>
+          <li>关卡体验与功能反馈</li>
+          <li>账号昵称、本地进度与设置相关问题</li>
+          <li>上架版本的使用建议与问题排查</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>联系方式</h2>
+        <p>如果你需要帮助，请通过邮箱联系我们：</p>
+        <a class="contact" href="mailto:971400982@qq.com">971400982@qq.com</a>
+        <p class="foot">这个邮箱可以直接作为 App Store Connect 中 Support URL 页面里的联系邮箱使用。</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
